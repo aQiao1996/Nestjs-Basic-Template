@@ -1,27 +1,32 @@
-.DS_Store
-node_modules/
-unpackage/
-dist/
-
-# local env files
-.env.local
-.env.*.local
-
-# Log files
+# Logs
+logs
+*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+*.lock
+package-lock.json
+tsconfig.build.tsbuildinfo
 
 # Editor directories and files
-.project
+.vscode/*
+!.vscode/extensions.json
+# 看不惯 @apply 之类的警告 Unknown at rule @applyscss(unknownAtRules) 配置以后重启编辑器就行了
+!.vscode/settings.json
+!.vscode/tailwindcss.json
 .idea
-.vscode
+.DS_Store
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
-*.sw*
-*.lock
-
-# Lock files
-package-lock.json
+*.sw?
+# 忽略 uploads 及其下的文件
+public/uploads/

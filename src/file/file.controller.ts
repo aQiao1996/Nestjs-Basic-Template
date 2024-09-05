@@ -1,4 +1,4 @@
-import { Body, Controller, Get, Post, Query, UploadedFile, UploadedFiles } from "@nestjs/common";
+import { Controller, Get, Post, Query, UploadedFile, UploadedFiles } from "@nestjs/common";
 import { ApiBearerAuth, ApiBody, ApiConsumes, ApiOperation, ApiQuery, ApiResponse, ApiTags } from "@nestjs/swagger";
 import { FileService } from "./file.service";
 import { upload, fileMimetypeFilter, uploads } from "./config/upload.config";
@@ -60,7 +60,8 @@ export class FileController {
   uploadBigFiles(@UploadedFile() file: Express.Multer.File) {
     return this.fileService.uploadBigFile(file);
   }
-  // 合并大文件
+
+  // * 合并大文件
   @Get("merge")
   @ApiQuery({ name: "文件hash" })
   @ApiOperation({ summary: "合并大文件", description: "调用大文件上传接口完成后需要合并大文件" })
