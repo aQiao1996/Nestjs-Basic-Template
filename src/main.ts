@@ -35,7 +35,11 @@ async function bootstrap() {
     .setVersion("1.0") // 设置文档版本
     .build();
   const document = SwaggerModule.createDocument(app, config);
-  SwaggerModule.setup("/api-docs", app, document);
+  SwaggerModule.setup("/api-docs", app, document, {
+    swaggerOptions: {
+      persistAuthorization: true, // swagger token 持久化
+    },
+  });
   await app.listen(3000);
 }
 bootstrap();
