@@ -92,10 +92,10 @@ var AuthGuard = (function () {
         var _c = (_b = (_a = request.headers.authorization) === null || _a === void 0 ? void 0 : _a.split(" ")) !== null && _b !== void 0 ? _b : [], type = _c[0], token = _c[1];
         return type === "Bearer" ? token : undefined;
     };
-    var _a, _b;
     AuthGuard = __decorate([
         (0, common_1.Injectable)(),
-        __metadata("design:paramtypes", [typeof (_a = typeof core_1.Reflector !== "undefined" && core_1.Reflector) === "function" ? _a : Object, typeof (_b = typeof jwt_1.JwtService !== "undefined" && jwt_1.JwtService) === "function" ? _b : Object])
+        __metadata("design:paramtypes", [core_1.Reflector,
+            jwt_1.JwtService])
     ], AuthGuard);
     return AuthGuard;
 }());

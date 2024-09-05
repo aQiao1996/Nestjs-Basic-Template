@@ -12,6 +12,7 @@ var typeorm_1 = require("@nestjs/typeorm");
 var config_1 = require("@nestjs/config");
 var user_module_1 = require("./user/user.module");
 var auth_module_1 = require("./auth/auth.module");
+var file_module_1 = require("./file/file.module");
 var AppModule = (function () {
     function AppModule() {
     }
@@ -31,6 +32,7 @@ var AppModule = (function () {
                 config_1.ConfigModule.forRoot({ isGlobal: true }),
                 user_module_1.UserModule,
                 auth_module_1.AuthModule,
+                file_module_1.FileModule,
             ],
             controllers: [],
             providers: [],

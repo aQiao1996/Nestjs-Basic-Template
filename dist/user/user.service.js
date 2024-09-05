@@ -155,11 +155,11 @@ var UserService = (function () {
             });
         });
     };
-    var _a, _b;
     UserService = __decorate([
         (0, common_1.Injectable)(),
         __param(0, (0, typeorm_1.InjectRepository)(user_entity_1.User)),
-        __metadata("design:paramtypes", [typeof (_a = typeof typeorm_2.Repository !== "undefined" && typeorm_2.Repository) === "function" ? _a : Object, typeof (_b = typeof jwt_1.JwtService !== "undefined" && jwt_1.JwtService) === "function" ? _b : Object])
+        __metadata("design:paramtypes", [typeorm_2.Repository,
+            jwt_1.JwtService])
     ], UserService);
     return UserService;
 }());
